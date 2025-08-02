@@ -1,0 +1,27 @@
+{
+  "name": "피아노앨리스",
+  "short_name": "피아노앨리스",
+  "description": "피아노앨리스 - 창의융합 피아노 교수법으로 뇌와 창의력을 남다르게",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#333333",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "images/logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "music"],
+  "lang": "ko",
+  "dir": "ltr"
+} 
